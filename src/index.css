@@ -1,0 +1,91 @@
+:root {
+  --font-family: 'Nunito', 'Noto Sans TC', 'Quicksand', sans-serif;
+  
+  /* Cute Pastel Palette */
+  --bg-color: #fcf7f8; /* Soft warm white / pinkish */
+  --surface-color: #ffffff;
+  --text-main: #5c5552;
+  --text-muted: #a09a98;
+  
+  --primary-color: #ffb7b2; /* Pastel pink */
+  --primary-hover: #ff9e99;
+  
+  --secondary-color: #b5ead7; /* Mint green */
+  --accent-color: #c7ceea; /* Periwinkle */
+  --warning-color: #ffdac1; /* Pastel orange */
+
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+  --border-radius-full: 9999px;
+
+  --shadow-sm: 0 2px 8px rgba(255, 183, 178, 0.15);
+  --shadow-md: 0 4px 16px rgba(255, 183, 178, 0.2);
+  --shadow-float: 0 8px 24px rgba(255, 183, 178, 0.3);
+
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  transition: var(--transition);
+}
+
+input, textarea, select {
+  font-family: inherit;
+  color: inherit;
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes pop {
+  0% { transform: scale(0.95); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-pop {
+  animation: pop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.hover-float:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-float);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+  background: #f0d4d4; 
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color); 
+}
